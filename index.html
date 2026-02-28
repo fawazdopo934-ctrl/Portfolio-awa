@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Awa Boube - Cybersecurity Specialist & Web Developer</title>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Loader Animation -->
+    <!-- <div class="loader-wrapper">
+      <div class="cyber-loader">
+        <span class="loader-text">SYSTEM BOOTING...</span>
+        <div class="progress-bar">
+          <div class="progress"></div>
+        </div>
+      </div>
+    </div> -->
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <span class="glitch-text" data-text="AWA BOUBE">AWA BOUBE</span>
+          <span class="logo-dot">.</span>
+        </div>
+
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active">Accueil</a></li>
+          <li><a href="#about" class="nav-link">À propos</a></li>
+          <li><a href="#skills" class="nav-link">Compétences</a></li>
+          <li><a href="#projects" class="nav-link">Projets</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#blog" class="nav-link">Blog</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-controls">
+          <button id="theme-toggle" class="theme-toggle">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Home Section -->
+      <section id="home" class="section home-section">
+        <div class="container">
+          <div class="home-content">
+            <div class="profile-image">
+              <img
+                src="images/profil.jpg"
+                alt="Awa Boube"
+                class="profile-img"
+              />
+              <div class="cyber-ring"></div>
+            </div>
+
+            <div class="home-text">
+              <h1 class="greeting">👋 Bonjour, je suis</h1>
+              <h2 class="name">Awa Boube</h2>
+
+              <div class="dynamic-title">
+                <span class="static-text">Je suis </span>
+                <span class="typing-text" id="typing"></span>
+              </div>
+
+              <p class="short-bio">
+                Passionnée par la cybersécurité et le développement web, je
+                conçois des systèmes sécurisés et performants.
+              </p>
+
+              <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">
+                  <i class="fas fa-eye"></i>
+                  Voir mes projets
+                </a>
+                <a
+                  href="cv/cv-awa-boube.pdf"
+                  download
+                  class="btn btn-secondary"
+                  id="download-cv"
+                >
+                  <i class="fas fa-download"></i>
+                  Télécharger CV
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                  <i class="fas fa-envelope"></i>
+                  Me contacter
+                </a>
+              </div>
+
+              <div class="social-links">
+                <a href="#" target="_blank" class="social-link">
+                  <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="#" target="_blank" class="social-link">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" target="_blank" class="social-link">
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" target="_blank" class="social-link">
+                  <i class="fab fa-medium"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="scroll-indicator">
+            <span>Découvrir</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section about-section">
+        <div class="container">
+          <h2 class="section-title" data-text="À PROPOS">À PROPOS</h2>
+
+          <div class="about-content">
+            <div class="about-info">
+              <div class="info-card glassmorphism">
+                <h3>Informations Personnelles</h3>
+                <ul class="info-list">
+                  <li><strong>Nom :</strong> Boube Awa</li>
+                  <li><strong>Date de naissance :</strong> 2005</li>
+                  <li><strong>Lieu de naissance :</strong> Tchamba</li>
+                  <li>
+                    <strong>Université :</strong> UCAO (Université Catholique de
+                    l'Afrique de l'Ouest)
+                  </li>
+                  <li><strong>Adresse :</strong> Adidogomé, Lomé</li>
+                  <li><strong>Pays :</strong> Togo</li>
+                  <li><strong>Téléphone :</strong> +228 97 85 97 76</li>
+                  <li><strong>Email :</strong> awa.boube@email.com</li>
+                </ul>
+              </div>
+
+              <div class="bio-card glassmorphism">
+                <h3>Parcours Académique</h3>
+                <div class="timeline">
+                  <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                      <span class="year">2023 - Présent</span>
+                      <h4>Licence en Cybersécurité</h4>
+                      <p>
+                        Université Catholique de l'Afrique de l'Ouest (UCAO)
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                      <span class="year">2020 - 2023</span>
+                      <h4>Baccalauréat Scientifique</h4>
+                      <p>Lycée de Tchamba</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-values">
+              <div class="value-card">
+                <i class="fas fa-shield-alt"></i>
+                <h4>Sécurité</h4>
+                <p>Protection des données et systèmes</p>
+              </div>
+
+              <div class="value-card">
+                <i class="fas fa-code"></i>
+                <h4>Innovation</h4>
+                <p>Solutions modernes et performantes</p>
+              </div>
+
+              <div class="value-card">
+                <i class="fas fa-graduation-cap"></i>
+                <h4>Apprentissage</h4>
+                <p>Veille technologique constante</p>
+              </div>
+
+              <div class="value-card">
+                <i class="fas fa-handshake"></i>
+                <h4>Intégrité</h4>
+                <p>Éthique professionnelle irréprochable</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section skills-section">
+        <div class="container">
+          <h2 class="section-title" data-text="COMPÉTENCES">COMPÉTENCES</h2>
+
+          <div class="skills-filter">
+            <button class="filter-btn active" data-filter="all">Tous</button>
+            <button class="filter-btn" data-filter="cybersecurity">
+              Cybersécurité
+            </button>
+            <button class="filter-btn" data-filter="development">
+              Développement
+            </button>
+          </div>
+
+          <div class="skills-content">
+            <!-- Cybersecurity Skills -->
+            <div
+              class="skills-category cybersecurity"
+              data-category="cybersecurity"
+            >
+              <h3><i class="fas fa-shield-halved"></i> Cybersécurité</h3>
+              <div class="skills-grid">
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <span>Sécurité réseau</span>
+                    <span class="skill-percent">90%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress" data-progress="90"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <span>Tests d'intrusion</span>
+                    <span class="skill-percent">85%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress" data-progress="85"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <span>Analyse des vulnérabilités</span>
+                    <span class="skill-percent">88%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress" data-progress="88"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <span>Cryptographie</span>
+                    <span class="skill-percent">82%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress" data-progress="82"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <span>Sécurité Web</span>
+                    <span class="skill-percent">87%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress" data-progress="87"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Development Skills -->
+            <div
+              class="skills-category development"
+              data-category="development"
+            >
+              <h3><i class="fas fa-code"></i> Développement</h3>
+              <div class="skills-grid">
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <span>Java</span>
+                    <span class="skill-percent">85%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress" data-progress="85"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <span>JavaScript</span>
+                    <span class="skill-percent">90%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress" data-progress="90"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <span>C</span>
+                    <span class="skill-percent">75%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress" data-progress="75"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <span>R</span>
+                    <span class="skill-percent">80%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress" data-progress="80"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <span>Python</span>
+                    <span class="skill-percent">88%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress" data-progress="88"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <span>HTML/CSS</span>
+                    <span class="skill-percent">95%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress" data-progress="95"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Radar Chart -->
+          <div class="radar-chart-container">
+            <canvas id="skillsRadar"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section projects-section">
+        <div class="container">
+          <h2 class="section-title" data-text="PROJETS">PROJETS</h2>
+
+          <div class="projects-filter">
+            <button class="filter-btn active" data-filter="all">Tous</button>
+            <button class="filter-btn" data-filter="cybersecurity">
+              Cybersécurité
+            </button>
+            <button class="filter-btn" data-filter="web">Sites Web</button>
+            <button class="filter-btn" data-filter="data">Data R</button>
+            <button class="filter-btn" data-filter="python">Python</button>
+          </div>
+
+          <div class="projects-grid" id="projects-grid">
+            <!-- Projects will be loaded dynamically via JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="section services-section">
+        <div class="container">
+          <h2 class="section-title" data-text="SERVICES">SERVICES</h2>
+
+          <div class="services-grid">
+            <div class="service-card glassmorphism">
+              <div class="service-icon">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <h3>Audit de sécurité</h3>
+              <p>
+                Analyse complète de vos systèmes pour identifier les
+                vulnérabilités
+              </p>
+              <a href="#contact" class="service-link"
+                >Demander un devis <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+
+            <div class="service-card glassmorphism">
+              <div class="service-icon">
+                <i class="fas fa-lock"></i>
+              </div>
+              <h3>Développement web sécurisé</h3>
+              <p>
+                Création d'applications web avec les meilleures pratiques de
+                sécurité
+              </p>
+              <a href="#contact" class="service-link"
+                >Demander un devis <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+
+            <div class="service-card glassmorphism">
+              <div class="service-icon">
+                <i class="fas fa-globe"></i>
+              </div>
+              <h3>Création de site vitrine</h3>
+              <p>Sites web modernes, responsives et optimisés</p>
+              <a href="#contact" class="service-link"
+                >Demander un devis <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+
+            <div class="service-card glassmorphism">
+              <div class="service-icon">
+                <i class="fas fa-bug"></i>
+              </div>
+              <h3>Analyse de vulnérabilité</h3>
+              <p>Tests d'intrusion et rapports détaillés</p>
+              <a href="#contact" class="service-link"
+                >Demander un devis <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+
+            <div class="service-card glassmorphism">
+              <div class="service-icon">
+                <i class="fas fa-chalkboard-teacher"></i>
+              </div>
+              <h3>Formation cybersécurité</h3>
+              <p>Sessions de formation pour vos équipes</p>
+              <a href="#contact" class="service-link"
+                >Demander un devis <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog Section -->
+      <section id="blog" class="section blog-section">
+        <div class="container">
+          <h2 class="section-title" data-text="BLOG CYBERSÉCURITÉ">
+            BLOG CYBERSÉCURITÉ
+          </h2>
+
+          <div class="blog-search">
+            <input
+              type="text"
+              id="blog-search"
+              placeholder="Rechercher un article..."
+            />
+            <i class="fas fa-search"></i>
+          </div>
+
+          <div class="blog-filters">
+            <button class="filter-btn active" data-category="all">Tous</button>
+            <button class="filter-btn" data-category="web-security">
+              Sécurité Web
+            </button>
+            <button class="filter-btn" data-category="best-practices">
+              Bonnes pratiques
+            </button>
+            <button class="filter-btn" data-category="attacks">Attaques</button>
+            <button class="filter-btn" data-category="crypto">
+              Cryptographie
+            </button>
+          </div>
+
+          <div class="blog-grid" id="blog-grid">
+            <!-- Blog posts will be loaded dynamically -->
+          </div>
+
+          <div class="pagination" id="blog-pagination"></div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section contact-section">
+        <div class="container">
+          <h2 class="section-title" data-text="CONTACT">CONTACT</h2>
+
+          <div class="contact-content">
+            <div class="contact-info">
+              <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <h4>Localisation</h4>
+                  <p>Adidogomé, Lomé, Togo</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <h4>Email</h4>
+                  <p>awa.boube@email.com</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                  <h4>Téléphone</h4>
+                  <p>+228 97 85 97 76</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <i class="fab fa-linkedin"></i>
+                <div>
+                  <h4>LinkedIn</h4>
+                  <p>/in/awa-boube</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <i class="fab fa-github"></i>
+                <div>
+                  <h4>GitHub</h4>
+                  <p>/awa-boube</p>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder=" "
+                  required
+                />
+                <label for="name">Nom complet</label>
+                <span class="error-message"></span>
+              </div>
+
+              <div class="form-group">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder=" "
+                  required
+                />
+                <label for="email">Email</label>
+                <span class="error-message"></span>
+              </div>
+
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder=" "
+                  required
+                />
+                <label for="subject">Sujet</label>
+                <span class="error-message"></span>
+              </div>
+
+              <div class="form-group">
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder=" "
+                  required
+                ></textarea>
+                <label for="message">Message</label>
+                <span class="error-message"></span>
+              </div>
+
+              <!-- Simple anti-spam -->
+              <div class="form-group anti-spam">
+                <label>Combien font 5 + 3 ?</label>
+                <input type="number" id="spam-check" required />
+              </div>
+
+              <button type="submit" class="btn btn-primary" id="submit-btn">
+                <span>Envoyer le message</span>
+                <i class="fas fa-paper-plane"></i>
+              </button>
+
+              <div class="form-message"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2024 Awa Boube - Cybersecurity Specialist & Web Developer</p>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Admin Dashboard (Hidden by default) -->
+    <div id="admin-dashboard" class="admin-dashboard" style="display: none">
+      <div class="admin-header">
+        <h3>Admin Dashboard</h3>
+        <button id="close-admin"><i class="fas fa-times"></i></button>
+      </div>
+
+      <div class="admin-content">
+        <div class="admin-section">
+          <h4>Ajouter un projet</h4>
+          <form id="add-project-form">
+            <input
+              type="text"
+              id="project-title"
+              placeholder="Titre"
+              required
+            />
+            <input
+              type="text"
+              id="project-desc"
+              placeholder="Description"
+              required
+            />
+            <select id="project-category">
+              <option value="cybersecurity">Cybersécurité</option>
+              <option value="web">Site Web</option>
+              <option value="data">Data R</option>
+              <option value="python">Python</option>
+            </select>
+            <input type="url" id="project-github" placeholder="Lien GitHub" />
+            <input type="url" id="project-demo" placeholder="Lien Démo" />
+            <button type="submit">Ajouter</button>
+          </form>
+        </div>
+
+        <div class="admin-section">
+          <h4>Projets existants</h4>
+          <div id="admin-projects-list"></div>
+        </div>
+      </div>
+
+      <button id="toggle-admin" class="admin-toggle">
+        <i class="fas fa-cog"></i>
+      </button>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/main.js"></script>
+    <!-- <script src="js/animations.js"></script> -->
+    <script src="js/filter.js"></script>
+    <script src="js/admin.js"></script>
+  </body>
+</html>
